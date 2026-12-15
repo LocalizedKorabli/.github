@@ -32,6 +32,8 @@ You can easily access the corresponding project repositories as well by clicking
 | 繁體中文 | [專案網址](https://github.com/LocalizedKorabli/Korabli-L10n-CHT) | [專案網址](https://github.com/LocalizedKorabli/Korabli-L10n-CHT-PublicTest) |
 | English | [Repository](https://github.com/LocalizedKorabli/Korabli-LESTA-I18N) | [Repository](https://github.com/LocalizedKorabli/Korabli-LESTA-I18N-PublicTest) |
 | 日本語 | [リポジトリ](https://github.com/LocalizedKorabli/Korabli-I18n-JA) | [リポジトリ](https://github.com/LocalizedKorabli/Korabli-I18n-JA-PT) |
+| Deutsch | [Repository](https://github.com/LocalizedKorabli/Korabli-I18n-DE) | [Repository](https://github.com/LocalizedKorabli/Korabli-I18n-DE-PT) |
+| Español | [Repositorio](https://github.com/LocalizedKorabli/Korabli-I18n-ES) | [Repositorio](https://github.com/LocalizedKorabli/Korabli-I18n-ES-PT) |
 
 ### Lesta Game Center（游戏启动器）本地化
 
